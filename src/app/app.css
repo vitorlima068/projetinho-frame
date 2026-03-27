@@ -1,0 +1,30 @@
+.titulo-p{
+    font-size: 40px;
+    font-weight: bolder;
+
+}
+.card{
+background-color: chartreuse;
+height: 290px;
+width:280px ;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: space-between;
+}
+.produto{
+font-size: 30px;
+}
+.descricao{
+font-size: 15px;
+width: 100px;
+height: 100px;
+background-color: aqua;
+}
+.preco{
+font-size: 20px;
+}
+.btn{
+    width: 100px;
+    padding: 10px;
+}
